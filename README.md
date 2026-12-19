@@ -4,11 +4,24 @@
 
 ## About
 
-DictPurge is a Python 3 modernization of the original Dymerge project.
+
+DictPurge is a Python 3-based modernized dictionary management tool.
 
 Originally developed by **Aryan Kumar Shrivastav**.
 - Compatible with Python 3.x
 - Author: **Aryan Kumar Shrivastav**
+
+
+- ### 🔧 DictPurge — Wordlist Management & Merging Tool
+A Python 3 CLI tool for merging, cleaning, and optimizing wordlists for security auditing and dictionary-based testing.
+
+**Key Features:**
+- **Merge & Organize:** Combine multiple wordlists or entire directories into a single dictionary.
+- **Deduplicate & Sort:** Remove duplicate entries while preserving order (`-u`), sort alphabetically (`-s`), or reverse (`-r`).
+- **Multi-Encoding Support:** Automatically reads `UTF-8` (with BOM stripping) and falls back to `Latin-1` for legacy or mixed-encoding wordlists.
+- **Crash-Safe Parsing:** Uses `surrogateescape` to safely handle raw, non-standard byte sequences commonly found in real-world password dumps.
+- **Archive Compression:** Export directly to `zip`, `gz`, `bz2`, `tar`, `tar.gz`, or `tar.bz2` (`-z`).
+- **Custom Word Injection:** Include targeted words on the fly (`-i`).
 
 ---
 
