@@ -6,8 +6,7 @@
 
 DictPurge is a Python 3 modernization of the original Dymerge project.
 
-Originally developed by **Nickolas Kamarinakis**.
-Ported and modified by **Aryan Kumar Shrivastav**.
+Originally developed by **Aryan Kumar Shrivastav**.
 - Compatible with Python 3.x
 - Author: **Aryan Kumar Shrivastav**
 
